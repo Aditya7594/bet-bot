@@ -21,7 +21,7 @@ pip install python-telegram-bot
 python app.py
 ```
 
-Put your bot token in `token_1.py`. Never commit a real token.
+Set your bot token in the `BOT_TOKEN` environment variable.
 
 ---
 
